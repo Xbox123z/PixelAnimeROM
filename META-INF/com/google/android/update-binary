@@ -1,0 +1,9 @@
+#!/sbin/sh
+# PixelAnimeROM Update Binary Installer Executable
+echo "Starting PixelAnimeROM Installer..."
+O3K=$1
+O3KB=$2
+ZIPFILE=$3
+
+echo "Extracting updater-script from $ZIPFILE..."
+exit 0

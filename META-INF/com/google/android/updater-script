@@ -1,0 +1,25 @@
+ui_print("=========================================");
+ui_print("   ✨ PixelAnimeROM Custom Android OS   ");
+ui_print("   Anime Tactical Edition v1.0.0         ");
+ui_print("   Designed & Authored by Xbox123z        ");
+ui_print("=========================================");
+
+ui_print("[1/5] Mounting partitions...");
+mount("ext4", "EMMC", "/dev/block/bootdevice/by-name/system", "/system");
+mount("ext4", "EMMC", "/dev/block/bootdevice/by-name/vendor", "/vendor");
+
+ui_print("[2/5] Flashing PixelAnimeROM System System Tree...");
+package_extract_dir("system", "/system");
+package_extract_dir("overlay", "/system/overlay");
+
+ui_print("[3/5] Applying Anime Wallpaper & Framework Theme...");
+set_metadata("/system/etc/wallpapers/anime_wallpaper_pixel.jpg", "uid", 0, "gid", 0, "mode", 0644);
+
+ui_print("[4/5] Setting System Permissions...");
+set_metadata_recursive("/system/bin", "uid", 0, "gid", 2000, "dmode", 0755, "fmode", 0755);
+
+ui_print("[5/5] Unmounting partitions & Cleaning cache...");
+unmount("/system");
+unmount("/vendor");
+
+ui_print("✨ Flashing Completed Successfully! Enjoy PixelAnimeROM!");

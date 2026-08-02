@@ -1,0 +1,30 @@
+# PixelAnimeROM System Properties
+# Designed & Authored by Xbox123z
+
+ro.build.id=PixelAnimeROM_v1.0
+ro.build.display.id=PixelAnimeROM-Aether-Tactical-v1.0
+ro.build.version.incremental=2026.08.02
+ro.build.version.sdk=34
+ro.build.version.preview_sdk=0
+ro.build.version.codename=REL
+ro.build.version.all_codenames=REL
+ro.build.version.release=14
+ro.build.version.release_or_codename=14
+ro.build.date=Sun Aug  2 13:00:00 CST 2026
+ro.build.type=userdebug
+ro.build.user=Xbox123z
+ro.build.host=antigravity-build-server
+ro.build.tags=release-keys
+
+# Device Identity
+ro.product.model=Pixel 8 Pro (Anime Edition)
+ro.product.brand=Google
+ro.product.name=PixelAnimeROM
+ro.product.device=husky
+ro.product.board=husky
+
+# System Wallpapers & Theme
+ro.config.wallpaper=/system/etc/wallpapers/anime_wallpaper_pixel.jpg
+ro.theme.primary_color=#FF69B4
+ro.theme.accent_color=#00F0FF
+ro.theme.style=anime_tactical
